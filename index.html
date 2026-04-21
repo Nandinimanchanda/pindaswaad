@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pind Da Swaad | Premium A2 Desi Cow Ghee</title>
+    <meta name="description" content="Experience the authentic taste of the village. Pure, honest, traditionally Bilona crafted A2 Desi Cow Ghee by Pind Da Swaad.">
+    <!-- Google Fonts for Minimalist Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- GSAP for Parallax and 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <nav class="navbar">
+        <div class="logo">PIND DA SWAAD</div>
+        <div class="nav-links">
+            <a href="#about">Story</a>
+            <a href="#process">Process</a>
+            <a href="#benefits">Benefits</a>
+        </div>
+        <a href="#contact" class="btn-primary">Order Now</a>
+    </nav>
+
+    <main>
+        <!-- Hero Section with 3D Parallax -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title" data-speed="0.8">The Purest Gold.<br>Crafted for You.</h1>
+                <p class="hero-subtitle" data-speed="0.9">100% Authentic A2 Desi Cow Ghee. Traditionally Bilona Crafted.</p>
+                <div class="hero-cta" data-speed="1">
+                    <a href="#contact" class="btn-solid">Experience Purity</a>
+                </div>
+            </div>
+            
+            <!-- 3D Parallax Container for Images -->
+            <div class="hero-image-wrapper">
+                <!-- User placed product image -->
+                <img src="assets/media__1776753362677.png" alt="A2 Cow Ghee Jar" class="hero-img z-3" id="heroProduct">
+                <!-- Floating decorative elements -->
+                <div class="floating-element el-1 z-2"></div>
+                <div class="floating-element el-2 z-1"></div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process" id="process">
+            <div class="container process-grid">
+                <div class="process-text">
+                    <h2 class="section-title">The Bilona Craft</h2>
+                    <p>We believe in the ways of our ancestors. Our ghee is prepared using the traditional ancient Indian Bilona method. Fresh A2 milk is curdled into yogurt, which is hand-churned in a wooden bi-directional churner. The resulting butter is then slow-cooked to perfection over a low flame, capturing the divine essence of pure nutrition.</p>
+                    <ul class="process-list">
+                        <li><span>01</span> Grass-fed A2 Cow Milk</li>
+                        <li><span>02</span> Natural Curdling</li>
+                        <li><span>03</span> Wooden Churning (Bilona)</li>
+                        <li><span>04</span> Slow Heating</li>
+                    </ul>
+                </div>
+                <div class="process-image-container parallax-image">
+                    <img src="assets/media__1776753362753.png" alt="Pouring golden ghee" class="process-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits" id="benefits">
+            <h2 class="section-title text-center">Essence of Wellness</h2>
+            <div class="container benefits-grid">
+                <div class="benefit-card col-1">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>Boosts Immunity</h3>
+                    <p>Rich in fat-soluble vitamins A, D, E, and K, building strong immunity and healthy bones.</p>
+                </div>
+                <div class="benefit-card col-2">
+                    <div class="benefit-icon">🔥</div>
+                    <h3>Improves Digestion</h3>
+                    <p>Stimulates stomach acid secretion, aiding in efficient digestion and nutrient absorption.</p>
+                </div>
+                <div class="benefit-card col-3">
+                    <div class="benefit-icon">✨</div>
+                    <h3>Radiant Skin</h3>
+                    <p>Nourishes skin from within, providing deep hydration and a natural, healthy glow.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Footer Section -->
+        <section class="contact" id="contact">
+            <div class="container contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title text-light">Pure, Honest, Uncompromised.</h2>
+                    <p class="text-light-muted">For direct orders and bulk inquiries, reach out to us today.</p>
+                    
+                    <div class="contact-details">
+                        <a href="tel:+917710512509" class="contact-link">
+                            <span class="icon">📞</span> +91 7710512509
+                        </a>
+                        <a href="https://wa.me/917710512509" class="contact-link" target="_blank">
+                            <span class="icon">💬</span> WhatsApp Us
+                        </a>
+                        <a href="mailto:contact.pinddaswaad@gmail.com" class="contact-link">
+                            <span class="icon">✉️</span> contact.pinddaswaad@gmail.com
+                        </a>
+                        <a href="https://www.instagram.com/pind_da.swaad/" class="contact-link" target="_blank">
+                            <span class="icon">📸</span> @pind_da.swaad
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-placeholder">
+                    <!-- Added a sleek contact form block for visual completeness -->
+                    <form class="minimal-form" onsubmit="event.preventDefault(); window.open('https://wa.me/917710512509', '_blank');">
+                        <h3>Send an Inquiry</h3>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                        <select name="quantity">
+                            <option value="1L">1 Liter Pack</option>
+                            <option value="2L">2 Liter Pack</option>
+                            <option value="Bulk">Bulk Order</option>
+                        </select>
+                        <button type="submit" class="btn-solid btn-full">Order via WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+            
+            <footer class="footer-bottom">
+                <p>&copy; 2026 Pind Da Swaad. All Rights Reserved. Crafted with purity.</p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
